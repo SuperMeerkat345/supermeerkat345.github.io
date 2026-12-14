@@ -37,6 +37,13 @@ plugins:
 # Keep the Python source and local Pygbag build files out of the published site.
 exclude:
   - stickman_hook/
+  - vendor/
+  - .bundle/
+  - .jekyll-cache/
+  - _site/
+  - Gemfile
+  - Gemfile.lock
+  - node_modules/
 
 # Exclude from processing.
 # The following items will not be processed, by default.
