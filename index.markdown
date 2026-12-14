@@ -7,7 +7,6 @@ title: home
 ---
 
 # SuperMeerkat345
-I am a high schooler who enjoys to program in my free time.
-Check out some of my projects here.
+My name is Artiom Tkachenko, I am a senior at Beachwood High School, and I enjoy programming in my free time.
 
-Check out my other links here
+Check out some of my projects [here]({{ '/projects.html' | relative_url }})

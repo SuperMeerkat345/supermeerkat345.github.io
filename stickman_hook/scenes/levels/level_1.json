@@ -1,0 +1,44 @@
+{
+  "level_id": 1,
+
+  "finish_line_pos": 5000, 
+
+  "player_spawn": {
+    "x": 275,
+    "y": 100
+  },
+
+  "objects": [
+    {
+      "type": "bounce_pad",
+      "x": 1400,
+      "y": 1000,
+      "width": 2000,
+      "height": 35,
+      "rotation": 0
+    },
+    {
+      "type": "bounce_pad",
+      "x": 250,
+      "y": 650,
+      "width": 300,
+      "height": 35,
+      "rotation": 35
+    },
+    {
+      "type": "swing",
+      "x": 0,
+      "y": 300
+    },
+    {
+      "type": "swing",
+      "x": 2000,
+      "y": 300
+    },
+    {
+      "type": "swing",
+      "x": 4000,
+      "y": 300
+    }
+  ]
+}
